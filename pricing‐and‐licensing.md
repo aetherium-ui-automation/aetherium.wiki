@@ -1,30 +1,28 @@
 # 💰 Pricing & Licensing
 
-Choose the plan that best fits your automation needs. All licenses are tied to a unique **Hardware ID** to ensure secure and dedicated access.
+Aetherium offers a transparent, hardware-based licensing model. Each license is tied to a specific **Hardware ID** to ensure secure operation within your environment.
 
 | Feature | Community | Professional | Enterprise |
 | :--- | :--- | :--- | :--- |
-| **Price** | Free (Trial) | $29 / Month | Contact Us |
-| **License Duration** | 14 Days | Annual / Monthly | Custom |
-| **Max Concurrent Tasks** | 1 | Unlimited | Unlimited |
-| **AI Processing (Gemini)** | Limited | Full Support* | Dedicated Quota |
-| **Commercial Use** | ❌ | ✅ | ✅ |
-| **Support** | GitHub Issues | Priority Email | 24/7 Dedicated |
+| **Price** | Free (Trial) | $290 / Year* | Contact Us |
+| **License Type** | 14-Day Trial | Annual License | Multi-Seat / Site |
+| **Blueprints** | ✅ Unlimited | ✅ Unlimited | ✅ Unlimited |
+| **AI Providers** | ✅ Full Access | ✅ Full Access | ✅ Full Access |
+| **Support** | GitHub Issues | Email Support | Priority Support |
+
+*\*Special introductory price. Includes 1 year of version updates.*
 
 ---
 
-### 🔑 How to Activate
-1. **Copy Hardware ID:** Open the **Account** tab in your Aetherium Engine Configuration.
-2. **Request License:** Click the **Purchase License** button to generate an automated email request.
-3. **Payment & Key:** After payment confirmation, a unique License Key will be sent to your email.
-4. **Activation:** Paste the key into the Engine and click 'Save' to unlock all features.
-
-> **Note on AI Processing:** > *The Professional license allows you to integrate your own Gemini API Key for high-volume automation tasks, ensuring you only pay for the tokens you actually use.*
+### 🔑 Hardware-Based Activation
+1. **Get ID:** Copy your Hardware ID from the **Account** tab in the Aetherium Engine.
+2. **Purchase:** Click **Purchase License** to send an automated request with your ID.
+3. **Activate:** Once the key is received, paste it into the engine to unlock the full version.
 
 ---
 
-### 📨 Contact & Support
-For custom enterprise quotes or billing inquiries, please contact:
+### 📨 Support & Custom Quotes
+For bulk licensing or specific enterprise requirements:
 **aetherium.ua@gmail.com**
 
 ---
