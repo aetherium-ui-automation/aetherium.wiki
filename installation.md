@@ -14,22 +14,22 @@ Setting up Aetherium is a fast and seamless process. This guide covers the step-
 ### 1. Welcome Screen
 Launch the `AetheriumSetup.msi`. The wizard will greet you and prepare the environment for installation.
 
-![Step 1 - Welcome Screen](https://raw.githubusercontent.com/aetherium-ui-automation/aetherium/main/docs/images/Installation%20Step%201.png)
+![Step 1 - Welcome Screen](https://github.com/aetherium-ui-automation/aetherium/blob/main/Installation%20Step%201.png)
 
 ### 2. Select Installation Folder
 Choose the destination folder for Aetherium. We recommend the default path. You can also choose whether to install the actuator for all users or just for yourself.
 
-![Step 2 - Folder Selection](https://raw.githubusercontent.com/aetherium-ui-automation/aetherium/main/docs/images/Installation%20Step%202.png)
+![Step 2 - Folder Selection](https://github.com/aetherium-ui-automation/aetherium/blob/main/Installation%20Step%202.png)
 
 ### 3. Confirm Installation
 The installer is now ready to deploy the automation engine and spatial mapping components to your machine. Click **Next** to begin.
 
-![Step 3 - Confirmation](https://raw.githubusercontent.com/aetherium-ui-automation/aetherium/main/docs/images/Installation%20Step%203.png)
+![Step 3 - Confirmation](https://github.com/aetherium-ui-automation/aetherium/blob/main/Installation%20Step%203.png)
 
 ### 4. Installation Complete
 Once the progress bar finishes, Aetherium is successfully installed. You can now close the wizard and launch the application.
 
-![Step 4 - Success](https://raw.githubusercontent.com/aetherium-ui-automation/aetherium/main/docs/images/Installation%20Step%204.png)
+![Step 4 - Success](https://github.com/aetherium-ui-automation/aetherium/blob/main/Installation%20Step%204.png)
 
 ---
 
