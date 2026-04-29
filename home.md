@@ -6,7 +6,6 @@
 * [💰 Pricing & Licensing](https://github.com/aetherium-ui-automation/aetherium/wiki/pricing%E2%80%90and%E2%80%90licensing) - View our flexible licensing plans.
 * [📜 Third-Party Licenses](https://github.com/aetherium-ui-automation/aetherium/wiki/licenses) - Open-source libraries and legal notices.
 * [🛠 Installation Guide](https://github.com/aetherium-ui-automation/aetherium/wiki/installation) - Set up the engine in minutes.
-* [📨 Support](https://github.com/aetherium-ui-automation/aetherium/wiki/support) - Get help or request new features.
 
 ---
 
