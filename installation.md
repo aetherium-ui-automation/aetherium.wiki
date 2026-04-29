@@ -1,35 +1,39 @@
 # Installation Guide 🛠
 
-Follow these steps to get your Aetherium engine up and running. The installation is designed to be fast, portable, and self-configuring.
+Setting up Aetherium is a fast and seamless process. This guide covers the step-by-step deployment using the Aetherium Setup Wizard.
 
 ## Prerequisites
 * **Operating System:** Windows 10 / Windows 11 (64-bit).
-* **Framework:** .NET Runtime (Latest stable version recommended).
-* **Access:** Administrator privileges are required.
+* **Framework:** .NET Framework (Ensure your system is up to date).
+* **Permissions:** Administrator privileges are recommended for a smooth installation.
 
-## Setup Process
+---
 
-### 1. Download & Run
-Obtain the latest Aetherium installer. Once you run the setup file, you will see the initial deployment screen.
+## Setup Steps
 
-![Installation Step 1 - Setup Wizard](נתיב_לתמונה_שלך_1)
+### 1. Welcome Screen
+Launch the `AetheriumSetup.msi`. The wizard will greet you and prepare the environment for installation.
 
-### 2. Component Deployment
-The wizard will handle the deployment of the automation driver and the spatial mapping engine. 
+![Step 1 - Welcome Screen](https://raw.githubusercontent.com/aetherium-ui-automation/aetherium/main/docs/images/Installation%20Step%201.png)
 
-![Installation Step 2 - Progress](נתיב_לתמונה_שלך_2)
+### 2. Select Installation Folder
+Choose the destination folder for Aetherium. We recommend the default path. You can also choose whether to install the actuator for all users or just for yourself.
 
-### 3. Initialization & Database
-On the first launch, Aetherium will automatically initialize its **Local Database Environment**. This internal DB manages your blueprints and spatial maps securely on your machine.
+![Step 2 - Folder Selection](https://raw.githubusercontent.com/aetherium-ui-automation/aetherium/main/docs/images/Installation%20Step%202.png)
 
-![Installation Step 3 - First Launch](נתיב_לתמונה_שלך_3)
+### 3. Confirm Installation
+The installer is now ready to deploy the automation engine and spatial mapping components to your machine. Click **Next** to begin.
 
-### 4. Activation
-Enter your License Key when prompted. The system will link the license to your Hardware ID for secure access.
+![Step 3 - Confirmation](https://raw.githubusercontent.com/aetherium-ui-automation/aetherium/main/docs/images/Installation%20Step%203.png)
 
-![Installation Step 4 - Activation Screen](נתיב_לתמונה_שלך_4)
+### 4. Installation Complete
+Once the progress bar finishes, Aetherium is successfully installed. You can now close the wizard and launch the application.
 
-## Post-Installation
-Once the setup is complete, the Aetherium icon will appear in your system tray, indicating the actuator is ready.
+![Step 4 - Success](https://raw.githubusercontent.com/aetherium-ui-automation/aetherium/main/docs/images/Installation%20Step%204.png)
 
-> **Security Note:** To ensure optimal performance, please ensure that your security software allows Aetherium to perform write operations within its installation directory.
+---
+
+## Final Configuration
+Upon the first launch, Aetherium will initialize its **Local Database Environment**. This internal DB securely stores your blueprints and spatial maps locally.
+
+> **Security Note:** Aetherium requires write permissions to its installation directory to maintain the local database and execution logs. If you encounter any issues, ensure your security software allows these operations.
