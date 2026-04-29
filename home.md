@@ -5,7 +5,7 @@
 ### 📖 Navigation
 * [💰 Pricing & Licensing](https://github.com/aetherium-ui-automation/aetherium/wiki/pricing%E2%80%90and%E2%80%90licensing) - View our flexible licensing plans.
 * [🛠 Installation Guide](https://github.com/aetherium-ui-automation/aetherium/wiki/installation) - Set up the engine in minutes.
-* [📨 Support](support) - Get help or request new features.
+* [📨 Support](https://github.com/aetherium-ui-automation/aetherium/wiki/support) - Get help or request new features.
 
 ---
 
