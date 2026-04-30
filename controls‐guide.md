@@ -82,7 +82,7 @@ Manage software licensing and organizational identity.
 | :--- | :--- |
 | **License Status** | Indicator of current license validity and expiration state. |
 | **Hardware ID** | Unique machine identifier for license binding. |
-| **Properties Grid** | Displays registered metadata such as **Organization Name** and **User Name**. |
+| **Properties Grid** | A dynamic display of internal license metadata, representing the specific attributes and organizational identity associated with the active license. |
 | **Extend / Purchase** | Opens a pre-filled email to request a license renewal or upgrade. |
 | **Contact Support** | Links directly to the GitHub Issues page for bug reports. |
 | **View Pricing** | Links to the Official Wiki for detailed licensing and pricing information. |
