@@ -48,7 +48,7 @@ Advanced protocols for web page interaction and element discovery.
 ## 🧠 Prompts Settings
 Manage the library of AI-driven test flows.
 
-![Prompts Settings](https://raw.githubusercontent.com/aetherium-ui-automation/aetherium/main/docs/images/prompts%20settings%20screen.png)
+![Prompts Settings](https://raw.githubusercontent.com/aetherium-ui-automation/aetherium/main/docs/images/prompt%20settings%20screen.png)
 
 | Control | Description |
 | :--- | :--- |
