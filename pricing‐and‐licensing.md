@@ -31,10 +31,11 @@ For larger organizations, we offer flexible licensing tiers:
 
 ---
 
-### 🔑 Hardware-Based Activation
-1. **Get ID:** Copy your Hardware ID from the **Account** tab in the Aetherium Engine.
-2. **Purchase:** Click **Purchase License** to send an automated request with your ID.
-3. **Activate:** Once the key is received, paste it into the engine to unlock the full version.
+### 🔑 License Activation Process
+1. **Get ID:** Open the **Account** tab in Aetherium Engine and copy your unique **Hardware ID**.
+2. **Purchase:** Click the **Purchase License** button. This will automatically open your email client with a pre-filled request containing your Hardware ID.
+3. **Receive License:** Once the transaction is complete, you will receive a `.lic` (License File) via email.
+4. **Activate:** Place the received license file into the Aetherium installation directory (or use the **'Import License'** option in the Account tab). The engine will automatically detect the file and unlock all professional features.
 
 ---
 
