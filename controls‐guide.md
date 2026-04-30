@@ -1,72 +1,74 @@
 # 📖 Detailed Control Manual
 
-This manual provides an in-depth explanation of every setting, toggle, and input within Aetherium.
+This manual provides an in-depth explanation of every configuration setting and control within Aetherium.
 
 ---
 
-## 🛠️ Step Editor (Blueprints)
-Refine specific interactions within a deterministic flow.
+## 🖥️ Main Execution Screen
+The primary operational interface for running automated flows.
+
+![Main Screen](https://raw.githubusercontent.com/aetherium-ui-automation/aetherium/main/docs/images/main%20screen.png)
+
+| Control | Description |
+| :--- | :--- |
+| **Execution / Stop** | Toggle button to start or abruptly terminate the current automation flow. |
+| **URL Bar** | Displays the current address and allows manual navigation to a target site. |
+| **Settings Button** | Opens the configuration panel (DOM, Prompts, Account, etc.). |
+| **Prompts Dropdown** | Select from your library of pre-defined AI flows to execute against the page. |
+
+---
+
+## 🛠️ Step Editor (Blueprint)
+Granular control over individual steps in a deterministic Blueprint.
 
 ![Step Editor](https://raw.githubusercontent.com/aetherium-ui-automation/aetherium/main/docs/images/edit%20step%20blueprint.png)
 
 | Control | Description |
 | :--- | :--- |
-| **Description** | A unique, friendly name for the automation step. |
-| **Action Type** | The specific interaction: Click, Type, Hover, Select, Clear, or KeyPress. |
-| **Value** | The data payload (e.g., text to type or an option to select). |
-| **Selector** | The CSS or XPath technical identifier for the target element. |
-| **Wait for Element** | When enabled, the engine will poll the DOM until the element is ready. |
-| **Timeout (sec)** | Maximum time to wait for a successful execution of this step. |
-| **Retry Count** | How many times to re-attempt the step if an error occurs. |
-| **Delay Before (ms)** | A micro-pause before executing the action (useful for UI transitions). |
-| **Continue on Error** | If checked, a failure in this step will not stop the entire Blueprint. |
+| **Description** | A friendly name for the step (e.g., "Click Search"). |
+| **Action Type** | The interaction method (Click, Type, Clear, etc.). |
+| **Value** | The text or value to be used in the action. |
+| **Selector** | The CSS or XPath identifier for the target element. |
+| **Element Wait** | If enabled, the engine ensures the element is ready before acting. |
+| **Timeout / Retries** | Configures time limits and re-attempt logic for stability. |
+| **Delay (ms)** | A micro-pause applied specifically before this step executes. |
 
 ---
 
-## 🌐 DOM Settings
-Configure how Aetherium parses and interprets the web page structure.
+## 🌐 DOM & Actuator Settings
+Advanced settings for how Aetherium interacts with and maps the web page.
 
 ![DOM Settings](https://raw.githubusercontent.com/aetherium-ui-automation/aetherium/main/docs/images/dom%20settings%20screen.png)
 
 | Control | Description |
 | :--- | :--- |
-| **Enable Shadow DOM** | Allows the engine to find elements hidden inside Shadow Roots. |
-| **Min. Visibility %** | Defines how much of an element must be on-screen to be "interactable." |
-| **Attribute Filtering** | Controls which HTML attributes (ID, Class, etc.) are sent to the AI. |
-| **DOM Sanitization** | Removes heavy tags like scripts/styles to save AI processing tokens. |
+| **Actuator Protocol** | Allows customization of internal scripts used for clicking, scrolling, and finding elements. |
+| **Spatial Map Script** | The script used to generate a contextual map of all "interesting" elements on the page. |
+| **Attributes to Include** | White-list of HTML attributes (id, title, etc.) used for element identification. |
+| **Max Depth / Ignored Tags** | Performance tuning for the DOM scanning engine. |
 
 ---
 
 ## 🧠 Prompts Settings
-Fine-tune the AI's communication and decision-making logic.
+Manage the library of AI-driven test flows.
 
 ![Prompts Settings](https://raw.githubusercontent.com/aetherium-ui-automation/aetherium/main/docs/images/prompts%20settings%20screen.png)
 
 | Control | Description |
 | :--- | :--- |
-| **System Prompt** | The core persona and rules used by the AI when interpreting your requests. |
-| **Prompt Templates** | Pre-defined structures for different automation tasks (Login, Data Entry, etc.). |
-| **Model Parameters** | Adjust temperature and Top P to control the AI's consistency. |
+| **Prompt Management** | Add, Edit, or Delete custom prompts for specific testing flows. |
+| **Model Selection** | Choose the AI provider (e.g., Gemini) for the current prompt. |
+| **System Prompt** | The high-level instructions that guide the AI's logic. |
 
 ---
 
-## ⚙️ General Settings
-Global application behavior and logging.
+## ⚙️ General, Account & About
+System-wide configuration and metadata.
 
-![General Settings](https://raw.githubusercontent.com/aetherium-ui-automation/aetherium/main/docs/images/general%20settings%20screen.png)
-
-| Control | Description |
+| Category | Key Controls |
 | :--- | :--- |
-| **Logging Level** | Set the verbosity of logs (Info, Debug, Trace). |
-| **Screenshot on Fail** | Automatically saves a visual state of the browser if an error occurs. |
-
----
-
-## 👤 Account & About
-Organizational licensing and technical system metadata.
-
-| Account Management | Technical Build Info |
-| :---: | :---: |
-| ![Account](https://raw.githubusercontent.com/aetherium-ui-automation/aetherium/main/docs/images/account%20settings%20screen.png) | ![About](https://raw.githubusercontent.com/aetherium-ui-automation/aetherium/main/docs/images/about%20settings%20screen.png) |
+| **General** | Log Level selection and "Screenshot on Fail" toggle. |
+| **Account** | License Key activation and Organization details. |
+| **About** | View Version, Engine Build, and critical **Installation/User Data paths**. |
 
 ---
