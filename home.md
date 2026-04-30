@@ -5,7 +5,7 @@
 ### 📖 Navigation
 * [🚀 Download Latest Release](https://github.com/aetherium-ui-automation/aetherium/releases) - Get the newest version.
 * [🐞 Contact Support (Report Issues)](https://github.com/aetherium-ui-automation/aetherium/issues) - Report bugs or request features.
-* [📑 Detailed Control Manual](https://github.com/aetherium-ui-automation/aetherium/wiki/controls-guide) - Full breakdown of every setting and screen.
+* [📑 Detailed Control Manual](https://github.com/aetherium-ui-automation/aetherium/wiki/controls%E2%80%90guide) - Full breakdown of every setting and screen.
 * [💰 Pricing & Licensing](https://github.com/aetherium-ui-automation/aetherium/wiki/pricing%E2%80%90and%E2%80%90licensing) - View our flexible licensing plans.
 * [📜 Third-Party Licenses](https://github.com/aetherium-ui-automation/aetherium/wiki/licenses) - Open-source libraries and legal notices.
 * [🛠 Installation Guide](https://github.com/aetherium-ui-automation/aetherium/wiki/installation) - Set up the engine in minutes.
