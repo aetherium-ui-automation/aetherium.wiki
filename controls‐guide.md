@@ -1,11 +1,13 @@
 # 📖 Detailed Control Manual
 
-This manual provides an in-depth explanation of every setting, toggle, and input within Aetherium to help you maximize the engine's performance.
+This manual provides an in-depth explanation of every setting, toggle, and input within Aetherium.
 
 ---
 
-## 🛠️ Edit Step (Blueprint)
-*Refer to the **Step Editor** screen for visual context.*
+## 🛠️ Step Editor (Blueprints)
+Refine specific interactions within a deterministic flow.
+
+![Step Editor](https://raw.githubusercontent.com/aetherium-ui-automation/aetherium/main/docs/images/edit%20step%20blueprint.png)
 
 | Control | Description |
 | :--- | :--- |
@@ -22,7 +24,9 @@ This manual provides an in-depth explanation of every setting, toggle, and input
 ---
 
 ## 🌐 DOM Settings
-*Configuration for how Aetherium "perceives" the web page.*
+Configure how Aetherium parses and interprets the web page structure.
+
+![DOM Settings](https://raw.githubusercontent.com/aetherium-ui-automation/aetherium/main/docs/images/dom%20settings%20screen.png)
 
 | Control | Description |
 | :--- | :--- |
@@ -34,46 +38,35 @@ This manual provides an in-depth explanation of every setting, toggle, and input
 ---
 
 ## 🧠 Prompts Settings
-*Fine-tuning the AI's communication and decision-making logic.*
+Fine-tune the AI's communication and decision-making logic.
+
+![Prompts Settings](https://raw.githubusercontent.com/aetherium-ui-automation/aetherium/main/docs/images/prompts%20settings%20screen.png)
 
 | Control | Description |
 | :--- | :--- |
 | **System Prompt** | The core persona and rules used by the AI when interpreting your requests. |
 | **Prompt Templates** | Pre-defined structures for different automation tasks (Login, Data Entry, etc.). |
-| **Model Parameters** | Adjust temperature and Top P to control the AI's creativity vs. consistency. |
+| **Model Parameters** | Adjust temperature and Top P to control the AI's consistency. |
 
 ---
 
 ## ⚙️ General Settings
-*Global application behavior and logging.*
+Global application behavior and logging.
+
+![General Settings](https://raw.githubusercontent.com/aetherium-ui-automation/aetherium/main/docs/images/general%20settings%20screen.png)
 
 | Control | Description |
 | :--- | :--- |
-| **Logging Level** | Set the verbosity of logs (Info, Debug, Trace). Important for troubleshooting. |
+| **Logging Level** | Set the verbosity of logs (Info, Debug, Trace). |
 | **Screenshot on Fail** | Automatically saves a visual state of the browser if an error occurs. |
-| **Startup Behavior** | Set whether the app launches with specific Blueprints or UI states. |
 
 ---
 
-## 👤 Account & Licensing
-*Managing your organizational identity.*
+## 👤 Account & About
+Organizational licensing and technical system metadata.
 
-| Control | Description |
-| :--- | :--- |
-| **License Key** | Your unique encrypted key to unlock full Aetherium features. |
-| **Organization** | The name of the department or company assigned to the license. |
-| **Extend / Purchase** | Link to initiate license renewal or purchase additional seats. |
+| Account Management | Technical Build Info |
+| :---: | :---: |
+| ![Account](https://raw.githubusercontent.com/aetherium-ui-automation/aetherium/main/docs/images/account%20settings%20screen.png) | ![About](https://raw.githubusercontent.com/aetherium-ui-automation/aetherium/main/docs/images/about%20settings%20screen.png) |
 
 ---
-
-## ℹ️ About & System Info
-*Technical metadata for support and compliance.*
-
-| Control | Description |
-| :--- | :--- |
-| **Version Details** | Displays both the Product Version and the Engine (Core) Build. |
-| **System Paths** | View the **Installation Path** (binaries) and **User Data Path** (logs/databases). |
-| **Legal Credits** | Link to the mandatory third-party open-source license list. |
-
----
-*For a high-level overview of these screens, see the [Visual Overview](https://github.com/aetherium-ui-automation/aetherium#%EF%B8%8F-visual-overview) in the README.*
