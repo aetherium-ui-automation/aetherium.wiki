@@ -3,6 +3,8 @@
 **Aetherium** is a high-performance, AI-driven automation engine designed for precision and speed. It bridges the gap between traditional deterministic automation and modern adaptive intelligence, offering a lightweight alternative to heavy enterprise suites.
 
 ### 📖 Navigation
+* [🚀 Download Latest Release](https://github.com/aetherium-ui-automation/aetherium/releases) - Get the newest version of Aetherium.
+* [🐞 Contact Support (Report Issues)](https://github.com/aetherium-ui-automation/aetherium/issues) - Report bugs or request new features via GitHub.
 * [💰 Pricing & Licensing](https://github.com/aetherium-ui-automation/aetherium/wiki/pricing%E2%80%90and%E2%80%90licensing) - View our flexible licensing plans.
 * [📜 Third-Party Licenses](https://github.com/aetherium-ui-automation/aetherium/wiki/licenses) - Open-source libraries and legal notices.
 * [🛠 Installation Guide](https://github.com/aetherium-ui-automation/aetherium/wiki/installation) - Set up the engine in minutes.
