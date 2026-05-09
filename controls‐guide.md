@@ -11,7 +11,7 @@ The primary operational interface for running automated flows.
 
 | Control | Description |
 | :--- | :--- |
-| **Execution / Stop** | Toggle button to start or abruptly terminate the current automation flow. |
+| **Execution / Stop** | Toggle button to start or terminate the current automation flow (allows picking GUI / CLI mode). |
 | **URL Bar** | Displays the current address and allows manual navigation to a target site. |
 | **Settings Button** | Opens the configuration panel (General, DOM, Prompts, etc.). |
 | **Prompts Dropdown** | Select from your library of pre-defined AI flows to execute against the page. |
