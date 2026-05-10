@@ -13,7 +13,7 @@ The primary operational interface for running automated flows.
 | :--- | :--- |
 | **Execution / Stop** | Toggle button to start or terminate the current automation flow (allows picking GUI / CLI mode). |
 | **URL Bar** | Displays the current address and allows manual navigation to a target site. |
-| **Settings Button** | Opens the configuration panel (General, DOM, Prompts, etc.). |
+| **Settings Button** | Opens the configuration panel (General, Prompts, etc.). |
 | **Prompts Dropdown** | Select from your library of pre-defined AI flows to execute against the page. |
 
 ---
@@ -28,7 +28,7 @@ Refine deterministic steps within a Blueprint.
 | **Prompt (Step Key)** | The unique identifier or prompt key for this specific step. |
 | **Action Type** | Defines the interaction: **Click** or **Type**. |
 | **Value** | The text payload to be entered (applicable only for **Type** actions). |
-| **Selector** | The XPath identifier for the target element (customizable via DOM settings). |
+| **Selector** | The XPath identifier for the target element. |
 | **Wait Time (ms)** | The duration to wait *after* this step is performed. Aetherium measures initial execution time in AI mode to optimize this value for Blueprint runs. |
 
 ---
