@@ -33,18 +33,6 @@ Refine deterministic steps within a Blueprint.
 
 ---
 
-## 🌐 DOM & Actuator Settings
-Advanced protocols for web page interaction and element discovery.
-
-![DOM Settings](https://raw.githubusercontent.com/aetherium-ui-automation/aetherium/main/docs/images/dom%20settings%20screen.png)
-
-| Control | Description |
-| :--- | :--- |
-| **Actuator Protocol** | Custom scripts used by Aetherium for clicking, scrolling elements into view, and finding elements. |
-| **Spatial Map Script** | The core script used to produce a map of all "interesting" elements on the web page. |
-
----
-
 ## 🧠 Prompt Settings
 Manage the library of AI-driven test flows.
 
